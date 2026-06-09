@@ -1,0 +1,573 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Platform Thesis · Wallace × Antimony</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="A strategic thesis on why the next decade of New Zealand real estate is won by operators who build platforms, not personalities who build books.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Carlito:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#F2ECE4;
+    --cream-2:#E7E5D6;
+    --paper:#F7F5ED;
+    --ink:#20302A;
+    --ink-2:#3C463F;
+    --body:#51554C;
+    --muted:#8C8C80;
+    --pink:#2F7355;
+    --pink-deep:#255F49;
+    --forest:#154A3D;
+    --sage:#A9CFB9;
+    --lav:#C5B8E8;
+    --blue:#4A5F82;
+    --line:rgba(32,48,42,.16);
+    --line-2:rgba(32,48,42,.08);
+    --serif:Georgia,"Gelasio","Times New Roman",serif;
+    --sans:Calibri,"Carlito","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--cream);color:var(--ink);font-family:var(--sans);font-weight:400;line-height:1.62;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}
+  body::before{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+  ::selection{background:var(--pink);color:#fff}
+
+  .nav{position:sticky;top:0;z-index:50;background:rgba(242,236,228,.85);backdrop-filter:saturate(140%) blur(14px);border-bottom:1px solid var(--line)}
+  .nav-inner{max-width:var(--maxw);margin:0 auto;padding:0 32px;height:64px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+  .wordmark{font-family:var(--serif);font-weight:700;font-size:23px;letter-spacing:-.01em;color:var(--ink);text-decoration:none;flex-shrink:0}
+  .wordmark span{color:var(--pink)}
+  .tabs{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+  .tab{font-family:var(--sans);font-size:13px;font-weight:400;letter-spacing:.01em;color:var(--body);background:none;border:1px solid transparent;padding:8px 15px;border-radius:100px;cursor:pointer;transition:all .25s ease;white-space:nowrap}
+  .tab .rn{font-family:var(--serif);font-style:italic;font-weight:500;margin-right:6px;color:var(--muted);transition:color .25s}
+  .tab:hover{color:var(--ink);background:rgba(45,45,45,.05)}
+  .tab.active{background:var(--forest);color:var(--cream);border-color:var(--forest)}
+  .tab.active .rn{color:var(--sage)}
+
+  .progress{position:fixed;top:0;left:0;height:2px;width:0;background:var(--pink);z-index:60;transition:width .1s linear}
+
+  .panel{display:none}
+  .panel.show{display:block;animation:panelIn .6s cubic-bezier(.2,.7,.2,1)}
+  @keyframes panelIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 32px}
+  section{padding:78px 0;border-bottom:1px solid var(--line-2)}
+  section:last-of-type{border-bottom:none}
+
+  .sec-num{font-family:var(--serif);font-style:italic;font-size:15px;color:var(--pink-deep);display:block;margin-bottom:20px;letter-spacing:.01em}
+  h2{font-family:var(--serif);font-weight:400;font-size:clamp(28px,4.2vw,44px);line-height:1.1;letter-spacing:-.01em;color:var(--ink);max-width:19ch}
+  h3{font-family:var(--serif);font-weight:600;font-size:21px;letter-spacing:0;line-height:1.2;color:var(--ink)}
+  p.body{font-size:17px;color:var(--body);max-width:64ch;margin-top:18px;line-height:1.65}
+  p.body + p.body{margin-top:15px}
+  .accent{color:var(--pink-deep)}
+  em{font-style:italic}
+  strong{font-weight:700;color:var(--ink-2)}
+  .statnote{font-size:12px;color:var(--muted);font-style:italic;margin-top:18px;max-width:74ch;line-height:1.5}
+
+  .hero{background:var(--forest);color:var(--cream);border-bottom:none;padding:96px 0 84px;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-12%;top:-30%;width:60%;height:160%;background:radial-gradient(circle at center,rgba(96,170,134,.22),transparent 62%);pointer-events:none}
+  .hero .wrap{position:relative;z-index:2}
+  .eyebrow{font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.17em;text-transform:uppercase;color:var(--sage);margin-bottom:30px}
+  .hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(38px,6.4vw,78px);line-height:1.02;letter-spacing:-.018em;max-width:17ch;color:#fff}
+  .hero h1 em{font-style:italic;font-weight:400}
+  .hero .sub{font-size:clamp(17px,1.9vw,20px);color:rgba(242,236,228,.84);max-width:58ch;margin-top:30px;line-height:1.55}
+  .meta{display:flex;flex-wrap:wrap;gap:38px;margin-top:54px;padding-top:30px;border-top:1px solid rgba(242,236,228,.18)}
+  .meta div{min-width:120px}
+  .meta .k{font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:rgba(242,236,228,.55);margin-bottom:8px}
+  .meta .v{font-family:var(--serif);font-size:17px;color:var(--cream)}
+
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:8px}
+  .stat{background:var(--cream);padding:34px 26px}
+  .stat .fig{font-family:var(--serif);font-weight:400;font-size:clamp(38px,4.8vw,56px);line-height:1;letter-spacing:-.01em;color:var(--ink)}
+  .stat .fig .u{font-size:.5em;color:var(--pink-deep)}
+  .stat .cap{font-size:14px;color:var(--body);margin-top:14px;line-height:1.5}
+
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:start}
+  .cols.tight{gap:40px}
+
+  .pull{font-family:var(--serif);font-weight:400;font-size:clamp(24px,3.2vw,36px);line-height:1.24;letter-spacing:-.008em;color:var(--ink);max-width:21ch}
+  .pull .accent{font-style:italic}
+  .quote-card{border-left:3px solid var(--pink);padding:6px 0 6px 28px;margin-top:32px}
+  .quote-card p{font-family:var(--serif);font-style:italic;font-size:20px;line-height:1.42;color:var(--ink-2)}
+  .quote-card .by{font-family:var(--sans);font-style:normal;font-size:13px;letter-spacing:.02em;color:var(--muted);margin-top:13px;line-height:1.5}
+
+  .grid-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:46px}
+  .pcard{background:var(--cream);padding:34px 32px;transition:background .3s}
+  .pcard:hover{background:var(--paper)}
+  .pcard .pn{font-family:var(--serif);font-style:italic;font-size:16px;color:var(--pink-deep);margin-bottom:16px}
+  .pcard h3{margin-bottom:13px}
+  .pcard p{font-size:15px;color:var(--body);line-height:1.55}
+
+  .features{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;margin-top:46px}
+  .feat{background:var(--paper);border:1px solid var(--line);border-radius:3px;padding:30px 30px 32px;transition:transform .3s ease,box-shadow .3s ease}
+  .feat:hover{transform:translateY(-3px);box-shadow:0 18px 40px -24px rgba(45,45,45,.4)}
+  .feat .tag{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--pink-deep);margin-bottom:14px}
+  .feat h3{margin-bottom:12px}
+  .feat p{font-size:15px;color:var(--body);line-height:1.55}
+
+  .vrows{margin-top:42px;border-top:1px solid var(--line)}
+  .vrow{display:grid;grid-template-columns:1fr 2fr;gap:34px;padding:27px 0;border-bottom:1px solid var(--line)}
+  .vrow .vh{font-family:var(--serif);font-size:20px;color:var(--ink)}
+  .vrow p{font-size:15px;color:var(--body);line-height:1.55}
+
+  /* stacked flywheel */
+  .fw{margin-top:46px;max-width:880px}
+  .fwv-step{display:flex;gap:26px;align-items:flex-start;background:var(--cream);border:1px solid var(--line);padding:28px 30px;border-radius:3px}
+  .fwv-step .n{font-family:var(--serif);font-size:42px;font-weight:400;color:var(--pink);line-height:.85;flex:0 0 auto;width:58px;letter-spacing:-.02em}
+  .fwv-step .c h4{font-family:var(--serif);font-weight:600;font-size:20px;color:var(--ink);margin-bottom:8px;line-height:1.2}
+  .fwv-step .c p{font-size:15px;color:var(--body);line-height:1.58}
+  .fwv-arrow{display:flex;justify-content:center;align-items:center;color:var(--pink);font-size:24px;padding:9px 0}
+  .fw-loop{margin-top:24px;background:var(--forest);color:var(--cream);padding:30px 32px;border-radius:3px;font-size:16px;line-height:1.62;max-width:880px}
+  .fw-loop .lc{display:flex;align-items:center;gap:12px;margin-bottom:16px;font-family:var(--serif);font-style:italic;font-size:15px;color:var(--sage)}
+  .fw-loop .lc .ar{font-size:20px}
+  .fw-loop b{color:var(--sage);font-weight:700}
+
+  .qs{margin-top:46px;display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line)}
+  .q{background:var(--cream);padding:30px 30px;display:flex;gap:20px;align-items:flex-start}
+  .q .qn{font-family:var(--serif);font-style:italic;font-size:27px;color:var(--pink);line-height:1;flex-shrink:0}
+  .q p{font-size:15.5px;color:var(--ink-2);line-height:1.5}
+
+  .closing{background:var(--forest);color:var(--cream);text-align:left}
+  .closing .big{font-family:var(--serif);font-weight:400;font-size:clamp(30px,4.6vw,54px);line-height:1.14;letter-spacing:-.01em;color:#fff;max-width:23ch}
+  .closing .big .accent{color:var(--sage);font-style:italic}
+  .closing .sign{margin-top:60px;padding-top:30px;border-top:1px solid rgba(242,236,228,.18);display:flex;justify-content:space-between;flex-wrap:wrap;gap:24px;align-items:flex-end}
+  .closing .sign .sm{font-size:13px;color:rgba(242,236,228,.65);max-width:34ch;line-height:1.55}
+  .closing .sign .wm{font-family:var(--serif);font-weight:700;font-size:30px;color:#fff}
+  .closing .sign .wm span{color:var(--sage)}
+
+  .ws{margin-top:46px;border-top:1px solid var(--line)}
+  .ws-row{display:grid;grid-template-columns:1.1fr 2fr;gap:30px;padding:26px 0;border-bottom:1px solid var(--line);align-items:start}
+  .ws-row .wn{font-family:var(--serif);font-size:19px;color:var(--ink)}
+  .ws-row .wn .pill{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.04em;color:var(--pink-deep);margin-top:10px;font-weight:700}
+  .ws-row p{font-size:15px;color:var(--body);line-height:1.55}
+  .invest-total{margin-top:26px;background:var(--forest);color:var(--cream);padding:24px 30px;border-radius:3px;font-family:var(--serif);font-size:clamp(18px,2.4vw,23px);letter-spacing:-.005em;text-align:center}
+  .invest-total span{color:var(--sage)}
+
+  .phases{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:46px}
+  .phase{background:var(--cream);padding:26px 20px}
+  .phase .pp{font-family:var(--serif);font-style:italic;font-size:15px;color:var(--pink-deep);margin-bottom:11px}
+  .phase h3{font-size:17px;margin-bottom:11px}
+  .phase p{font-size:13px;color:var(--body);line-height:1.5}
+
+  .outcomes{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:46px}
+  .outcomes.five{grid-template-columns:repeat(5,1fr)}
+  .oc{background:var(--cream);padding:30px 24px}
+  .oc .of{font-family:var(--serif);font-size:44px;font-weight:400;line-height:1;color:var(--ink);letter-spacing:-.01em}
+  .oc .of .u{font-size:.46em;color:var(--pink-deep)}
+  .oc p{font-size:13.5px;color:var(--body);margin-top:14px;line-height:1.5}
+
+  .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+  .rv.in{opacity:1;transform:none}
+
+  footer.foot{background:var(--cream-2);border-top:1px solid var(--line);padding:40px 0}
+  .foot .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:18px;align-items:center}
+  .foot .c{font-size:12.5px;color:var(--muted)}
+  .foot .tag{font-family:var(--serif);font-style:italic;font-size:14px;color:var(--body)}
+
+  @media(max-width:860px){
+    .nav-inner{height:auto;padding:14px 20px;flex-direction:column;align-items:flex-start;gap:12px}
+    .tabs{justify-content:flex-start}
+    .wrap{padding:0 22px}
+    section{padding:54px 0}
+    .cols,.stats,.grid-cards,.features,.qs{grid-template-columns:1fr}
+    .stats,.grid-cards,.qs{grid-template-columns:1fr 1fr}
+    .phases,.outcomes,.outcomes.five{grid-template-columns:repeat(2,1fr)}
+    .vrow,.ws-row{grid-template-columns:1fr;gap:10px}
+    .meta{gap:24px}
+    .fwv-step{padding:22px 20px;gap:18px}
+    .fwv-step .n{width:46px;font-size:34px}
+  }
+  @media(max-width:520px){
+    .stats,.outcomes,.outcomes.five{grid-template-columns:1fr}
+    .grid-cards,.qs,.phases{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#" class="wordmark" onclick="go(0);return false;">antimony<span>.</span></a>
+    <div class="tabs">
+      <button class="tab active" onclick="go(0)"><span class="rn">I</span>The Platform Thesis</button>
+      <button class="tab" onclick="go(1)"><span class="rn">II</span>The Two-Sided Magnet</button>
+      <button class="tab" onclick="go(2)"><span class="rn">III</span>The Engagement</button>
+    </div>
+  </div>
+</nav>
+
+<!-- ===================== TAB I · THE PLATFORM THESIS ===================== -->
+<div class="panel show" id="panel-0">
+
+  <header class="hero">
+    <div class="wrap">
+      <div class="eyebrow rv">A Working Thesis · Wallace Real Estate</div>
+      <h1 class="rv">Most agencies are a person. Wallace is a <em>platform.</em></h1>
+      <p class="sub rv">Luke didn't come up through real estate. He came up building operating companies. In a market sold on personality, that isn't a gap to cover. Over the next decade it's the entire advantage.</p>
+      <div class="meta rv">
+        <div><div class="k">Prepared for</div><div class="v">Luke Nutting</div></div>
+        <div><div class="k">Role</div><div class="v">Founder &amp; CEO</div></div>
+        <div><div class="k">Developed with</div><div class="v">Antimony Studio</div></div>
+        <div><div class="k">Date</div><div class="v">June 2026</div></div>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <div class="wrap">
+      <span class="sec-num rv">01 · The window is open now</span>
+      <h2 class="rv">The market isn't roaring. It's rebuilding. That's exactly when the next decade gets decided.</h2>
+      <p class="body rv">The noise has gone out of the market, and that's the point. Queenstown-Lakes recently set a district record at $1.83m, the national median is holding firm in the high $780,000s and rising year on year, and REINZ describes confidence as rebuilding gradually rather than accelerating. Nobody is being carried by a boom. Every gain is being earned.</p>
+      <p class="body rv">Booms reward whoever shows up. Rebuilds reward whoever is positioned. The agencies that will define the next cycle are being chosen right now, while the market is quiet enough for positioning to matter and before the next wave makes everyone look good again. This is the window.</p>
+      <div class="stats rv">
+        <div class="stat"><div class="fig">21</div><div class="cap">Agents across three offices today, Browns Bay to Christchurch. The platform to scale.</div></div>
+        <div class="stat"><div class="fig">4.9</div><div class="cap">Vendor rating. The operation already delivers. The brand just doesn't show it yet.</div></div>
+        <div class="stat"><div class="fig">200<span class="u">+</span></div><div class="cap">Active listings. Real scale, built quietly, while the market was meant to be slow.</div></div>
+        <div class="stat"><div class="fig">20<span class="u">%</span></div><div class="cap">The share of New Zealand's solar market Luke built at Lightforce. He has taken a platform to national scale once already.</div></div>
+      </div>
+      <p class="statnote rv">Figures: Wallace team, listings and vendor rating per Wallace Real Estate; Lightforce scale per founder background. Market figures per REINZ, late 2025 to early 2026 (Queenstown-Lakes district record and national median).</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <span class="sec-num rv">02 · How almost every agency is built</span>
+      <h2 class="rv">The whole industry rests on a fragile asset: personality.</h2>
+      <p class="body rv">Walk into most agencies and the brand is a face. The top broker is the business. The logo is really just a frame around a person, and the value of the firm walks out the door every time that person does. It's the same flaw at every level: the rainmaker who leaves and takes the book, the franchise that's only as good as its loudest principal, the founder whose face is on every billboard and whose business stops the day they do.</p>
+      <p class="body rv">It works right up until it doesn't. Personality doesn't scale past one diary. It doesn't transfer to the next agent. It can't be trained, banked, or sold. And it's exactly what a competitor poaches. An agency built on personalities is a collection of flight risks with a shared sign out front.</p>
+    </div>
+  </section>
+
+  <section style="background:var(--cream-2)">
+    <div class="wrap">
+      <span class="sec-num rv">03 · The thesis</span>
+      <div class="pull rv">The next decade of New Zealand real estate gets won by operators who build <span class="accent">platforms,</span> not personalities who build books.</div>
+      <p class="body rv" style="margin-top:34px">A platform is the opposite of a personality. It compounds instead of ageing. It scales past one person's calendar. It can be trained into the next agent and the one after. It survives anyone leaving, because the value lives in the system, not the individual. Build it once and it keeps paying. That's the entire logic of how Luke built Lightforce, and it's exactly what almost nobody in this industry has done.</p>
+      <p class="body rv">Wallace's advantage was never going to be a bigger personality. It's a better operating system: the training, the leadership, the systems, the culture, and the brand that makes all of it legible from the outside. That is the asset. Everything else is decoration.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <span class="sec-num rv">04 · Why Wallace is built for this</span>
+      <h2 class="rv">Built for who Luke is, not who he isn't.</h2>
+      <p class="body rv">Luke is an operator-founder, not a celebrity broker, and the brand has to be built for the person he actually is or it won't last. He scaled Lightforce to more than 120 people across seven hubs and over a fifth of New Zealand's solar market. That isn't a sales record. It's a track record of building a company that runs and grows without depending on any one person, including him. He's still at it now, building the systems, and the technology, to run Wallace like the operating company it is.</p>
+      <p class="body rv">That's rare in real estate, and it's the most valuable thing Wallace owns. The job isn't to manufacture a personality Luke doesn't have. It's to make the thing he genuinely is, a builder of platforms, people and performance, unmistakable to the only people who matter: the agents and operators who'll build Wallace with him.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <span class="sec-num rv">05 · Two ways to build an agency</span>
+      <div class="cols">
+        <div class="rv"><h3 style="margin-bottom:14px">The personality model.</h3><p class="body" style="margin-top:0">A few stars carry the brand. Recruitment is poaching, retention is counter-offers, and growth is capped by how many hours the best people can physically work. When a star leaves, a chunk of the business leaves with them. The agency is only ever as strong as whichever top performer is least likely to stay.</p></div>
+        <div class="rv"><h3 style="margin-bottom:14px;color:var(--pink-deep)">The platform model.</h3><p class="body" style="margin-top:0">Systems, training, leadership and culture make ordinary agents good and good agents exceptional. The brand belongs to the business, not the broker. Growth comes from a machine that keeps running when any one person stops. This is what Wallace already is, and what the market can't yet see.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--cream-2)">
+    <div class="wrap">
+      <span class="sec-num rv">06 · The principles to build on</span>
+      <h2 class="rv">Six rules for building the platform, not the spotlight.</h2>
+      <div class="grid-cards rv">
+        <div class="pcard"><div class="pn">i</div><h3>Build the system, not the spotlight.</h3><p>Founder visibility is a tool, not the strategy. Every piece of Luke's profile should ladder back to the platform: the systems, the training, the leadership. The point is never look at Luke. It's look at what Luke builds.</p></div>
+        <div class="pcard"><div class="pn">ii</div><h3>Make every decision earn its place.</h3><p>The real audiences are the people who'll build Wallace. Test every brand, content and design decision against one question: does this make the right agent call, and the right owner-operator answer? If it doesn't, it's vanity.</p></div>
+        <div class="pcard"><div class="pn">iii</div><h3>Operations is the story.</h3><p>Most agencies tell a story about results. Wallace's story is how the results happen: the training that makes agents better, the systems that remove the grind, the culture that keeps people. That story is far harder to copy than a sold sticker.</p></div>
+        <div class="pcard"><div class="pn">iv</div><h3>Grow by gravity, not by chase.</h3><p>Chasing agents and acquisitions signals need. A platform that visibly works pulls them in. Build something the best agents and operators want to be part of, then let the credibility do the recruiting.</p></div>
+        <div class="pcard"><div class="pn">v</div><h3>Show up as well as you operate.</h3><p>A 4.9 vendor rating and a website that doesn't convert is value leaking in plain sight. The brand, the digital experience and the first impression have to be as good as the operation behind them, or the platform stays invisible.</p></div>
+        <div class="pcard"><div class="pn">vi</div><h3>Position before the market moves.</h3><p>The rebuild is the quiet before the next cycle. The agencies that own the conversation now are the ones that compound through the upswing. Position for the move before the market makes it obvious to everyone.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <span class="sec-num rv">07 · The platform flywheel</span>
+      <div class="cols tight">
+        <div class="rv"><h2>Why a platform compounds, and a personality can't.</h2></div>
+        <div class="rv">
+          <p class="body" style="margin-top:0">A working platform makes its agents measurably better. Better agents win better listings and better results. Those results, told as a story about the system behind them, become visible proof that Wallace is the place to build a career. That proof pulls in the next ambitious agent and the next owner-operator weighing their options. More people on the platform, more proof, and the wheel turns faster.</p>
+          <p class="body">A personality can't do this. It doesn't compound, it ages. A competitor can poach your best broker by Friday. What they can't poach is years of systems, training and culture, because you can buy a person but you can't buy a platform. It's the only advantage in this industry that holds.</p>
+        </div>
+      </div>
+      <div class="fw rv">
+        <div class="fwv-step"><div class="n">01</div><div class="c"><h4>A platform by design</h4><p>Systems, training and leadership make every agent better. The advantage is built in, not hired in.</p></div></div>
+        <div class="fwv-arrow">&darr;</div>
+        <div class="fwv-step"><div class="n">02</div><div class="c"><h4>Agents who do their best work</h4><p>Backed by the operation, agents win listings and results they couldn't on their own.</p></div></div>
+        <div class="fwv-arrow">&darr;</div>
+        <div class="fwv-step"><div class="n">03</div><div class="c"><h4>Proof the market can see</h4><p>Those results, told as a story about the system behind them, become visible credibility.</p></div></div>
+        <div class="fwv-arrow">&darr;</div>
+        <div class="fwv-step"><div class="n">04</div><div class="c"><h4>The right people come to Wallace</h4><p>Ambitious agents and owner-operators see the proof and want in. Recruiting and acquisition stop being a chase.</p></div></div>
+        <div class="fwv-arrow">&darr;</div>
+        <div class="fwv-step"><div class="n">05</div><div class="c"><h4>The platform gets stronger</h4><p>Every good person who joins raises the standard and adds to the proof. The system compounds.</p></div></div>
+        <div class="fw-loop">
+          <div class="lc"><span class="ar">&#8635;</span><span>And then it turns again, faster</span></div>
+          Each cycle makes the platform more valuable and harder to catch. A competitor selling personality can copy a campaign, but not the years of compounding underneath it. <b>You can buy a person. You can't buy a platform.</b>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <span class="sec-num rv">08 · Where Antimony fits</span>
+      <h2 class="rv">Luke built the platform. Antimony makes the market see it.</h2>
+      <p class="body rv">Wallace already operates like a platform. What it doesn't yet have is the brand, the founder profile and the system to make that legible to the agents and operators who decide where to build. That's Antimony's job, and it maps directly to the engagement in the final tab.</p>
+      <div class="vrows rv">
+        <div class="vrow"><div class="vh">Founder Brand &amp; Narrative</div><p>Codify Luke's authority as a builder of platforms, people and performance, built for who he is, and make it unmistakable in market.</p></div>
+        <div class="vrow"><div class="vh">Platform Positioning</div><p>Define Wallace as the most attractive platform in New Zealand residential real estate for ambitious agents and operators, and ladder every message back to the system.</p></div>
+        <div class="vrow"><div class="vh">Content &amp; Credibility Engine</div><p>A thought-leadership and content system that compounds reputation, recruitment pipeline and acquisition conversations month after month.</p></div>
+        <div class="vrow"><div class="vh">Recruitment &amp; Acquisition System</div><p>The employer brand, the agent value proposition, and the acquisition and partnership positioning that make the right people call and answer.</p></div>
+        <div class="vrow"><div class="vh">Measurement &amp; Advisory</div><p>Tracking enquiries, conversations, retention and expansion, with an ongoing strategic line to sharpen the platform as it scales.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--cream-2)">
+    <div class="wrap">
+      <span class="sec-num rv">09 · Questions for the working session</span>
+      <h2 class="rv">The questions that will shape the platform.</h2>
+      <div class="qs rv">
+        <div class="q"><div class="qn">1</div><p>If everyone forgot Luke's name tomorrow, what would still make an agent choose Wallace? That answer is the platform.</p></div>
+        <div class="q"><div class="qn">2</div><p>What does Wallace do operationally that the agency down the road genuinely can't, and does the market know it?</p></div>
+        <div class="q"><div class="qn">3</div><p>Which ambitious agents in the country would build at Wallace if the proposition were impossible to ignore, and what would make them call?</p></div>
+        <div class="q"><div class="qn">4</div><p>Which sub-scale agencies or owner-operators are quietly thinking about succession or partnership right now?</p></div>
+        <div class="q"><div class="qn">5</div><p>What's the one thing about how Wallace trains, backs and keeps its people that should be famous?</p></div>
+        <div class="q"><div class="qn">6</div><p>Where is the 4.9-rated operation leaking value because the brand and website don't show it?</p></div>
+        <div class="q"><div class="qn">7</div><p>How much of the growth still depends on Luke personally, and how does it become a system that runs without him?</p></div>
+        <div class="q"><div class="qn">8</div><p>If Wallace is the obvious national platform in three years, what did it start owning in the next twelve months?</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="closing">
+    <div class="wrap">
+      <div class="big rv">Personalities sell houses. Platforms build companies. Wallace was always meant to be the <span class="accent">second kind.</span></div>
+      <div class="sign rv">
+        <div class="sm">A strategic thesis prepared for Luke Nutting, Founder &amp; CEO, Wallace Real Estate. Developed with Antimony Studio.</div>
+        <div class="wm">antimony<span>.</span></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ===================== TAB II · THE TWO-SIDED MAGNET ===================== -->
+<div class="panel" id="panel-1">
+
+  <header class="hero">
+    <div class="wrap">
+      <div class="eyebrow rv">A Second Thesis · The Growth Engine</div>
+      <h1 class="rv">Wallace grows on <em>two sides</em> at once.</h1>
+      <p class="sub rv">Every other agency competes for one scarce thing: good agents. Wallace can pull two at the same time, the agents who want to build a career and the operators who want a place to land. Same platform, two audiences, one engine.</p>
+      <div class="meta rv">
+        <div><div class="k">Prepared for</div><div class="v">Luke Nutting</div></div>
+        <div><div class="k">Subject</div><div class="v">Recruitment &amp; acquisition</div></div>
+        <div><div class="k">Developed with</div><div class="v">Antimony Studio</div></div>
+        <div><div class="k">Date</div><div class="v">June 2026</div></div>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <div class="wrap">
+      <span class="sec-num rv">01 · The growth most agencies can't access</span>
+      <h2 class="rv">Most agencies have one lever. Wallace has two.</h2>
+      <p class="body rv">The typical growth story in real estate is recruitment: poach a few good agents, hope they stay, repeat. It's slow, expensive, and a knife fight, because everyone is chasing the same small pool of proven names.</p>
+      <p class="body rv">Wallace has a second lever almost nobody uses well. Because it's a platform and not a personality, it can absorb whole operations: the owner-operator running a sub-scale agency who is tired of carrying the back office, the principal thinking about succession, the small firm that would rather be part of something than keep doing everything alone. One side is agents who want to build. The other is operators who want to land somewhere better. The same platform answers both.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <span class="sec-num rv">02 · Side one, the ambitious agent</span>
+      <h2 class="rv">The agency ambitious agents don't leave.</h2>
+      <p class="body rv">The best agents don't actually want to be lone rainmakers forever. They want leverage: systems that remove the grind, training that makes them sharper, a brand that opens doors, and a team that backs them. The agencies losing people are the ones that hand over a desk and a split and call it support.</p>
+      <p class="body rv">And they're losing them right now. A quiet market only makes the recruiters louder. The best agents are being approached every week, and each one who walks takes their listings, their pipeline and a piece of the team's momentum out the door with them. The damage is rarely about money. It's that nobody made staying the obvious choice.</p>
+      <p class="body rv">Wallace's pitch to an ambitious agent is the platform itself: you'll be better here, and you'll build something that lasts rather than survive another year on your own. Done right, that's the agency agents don't leave. The target is ninety percent retention, against an industry that treats losing a quarter of its people every year as normal. Retention isn't a perk. It's the cheapest growth there is.</p>
+      <div class="quote-card rv">
+        <p>"I didn't leave my last agency for more money. I left because I was carrying it, and it was never going to carry me."</p>
+        <div class="by">The thing a strong agent says when they move. The platform is the answer to it.</div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--cream-2)">
+    <div class="wrap">
+      <span class="sec-num rv">03 · Side two, the owner-operator</span>
+      <h2 class="rv">The platform operators want to join.</h2>
+      <p class="body rv">There's a quiet wave of sub-scale agencies and owner-operators across the country who are very good at selling and exhausted by everything else: the compliance, the systems, the marketing, the recruitment, the back office that never sleeps. Many are a few years from succession with no obvious exit. Most would never call themselves a seller. All of them are reachable by an operator who has built the platform they're missing.</p>
+      <p class="body rv">That's the acquisition and partnership story, and it's uniquely Luke's to tell, because he's the rare person in the room who has actually built the operating company they wish they had. The aim over twelve months is twenty-plus genuine conversations with owner-operators weighing succession or partnership. Each one is a step toward Wallace becoming the natural home for the operators a consolidating market leaves behind.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <span class="sec-num rv">04 · What pulls both sides</span>
+      <h2 class="rv">Luke's authority is what makes both sides call.</h2>
+      <p class="body rv">Both audiences answer to the same thing: proof that the person at the top has built this before. Not a personal brand in the influencer sense, but credibility as an operator. When Luke is established as a leading voice on operator-led growth in New Zealand real estate, the right agents already know who he is before the first conversation, and the right operators already trust where they'd be landing.</p>
+      <p class="body rv">That's the founder brand's real job. It isn't visibility for its own sake. It's the magnet that makes the platform's two-sided growth happen on its own: the content, the speaking, the thought leadership, all laddering back to the same message, that Wallace is the platform built by someone who knows how to build.</p>
+    </div>
+  </section>
+
+  <section style="background:var(--cream-2)">
+    <div class="wrap">
+      <span class="sec-num rv">05 · The proof underneath it all</span>
+      <h2 class="rv">None of it works if the brand doesn't match the operation.</h2>
+      <p class="body rv">The platform claim has to be believable, and belief comes from how Wallace shows up. A 4.9 vendor rating says the operation is excellent. A website that doesn't reflect the quality of the business, or turn a vendor's curiosity into an appraisal request, says the opposite, and that gap quietly undermines every recruitment and acquisition conversation.</p>
+      <p class="body rv">So the brand, the digital experience and the first impression aren't a separate vanity project. They're the proof layer the whole two-sided engine rests on. An agent or operator deciding whether to bet their career on Wallace will judge the platform by how it presents itself long before they ever meet the team.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <span class="sec-num rv">06 · Where Antimony fits</span>
+      <h2 class="rv">Build the magnet, and the growth runs itself.</h2>
+      <p class="body rv">The two-sided engine doesn't need more chasing. It needs the assets and the system that make Wallace impossible to ignore for both audiences, then lets the credibility do the work.</p>
+      <div class="vrows rv">
+        <div class="vrow"><div class="vh">Employer Brand &amp; Agent Proposition</div><p>The careers narrative, the recruitment campaigns and the agent value proposition that make the right agents see Wallace as the place to build, and stay.</p></div>
+        <div class="vrow"><div class="vh">Acquisition &amp; Partnership Positioning</div><p>The outreach narratives, pitch materials and partnership positioning that open genuine conversations with owner-operators and sub-scale agencies.</p></div>
+        <div class="vrow"><div class="vh">Founder Authority Platform</div><p>Luke's content, speaking and earned-media presence as a leading voice on operator-led growth, the magnet that pulls both sides.</p></div>
+        <div class="vrow"><div class="vh">Brand &amp; Digital Credibility</div><p>The brand and digital experience that finally match the operation, so the proof layer holds up under the scrutiny of someone deciding to join.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="closing">
+    <div class="wrap">
+      <div class="big rv">Everyone else is fighting over agents. Wallace can build the one place agents and operators both <span class="accent">want to be.</span></div>
+      <div class="sign rv">
+        <div class="sm">A second thesis prepared for Luke Nutting, Wallace Real Estate. Developed with Antimony Studio.</div>
+        <div class="wm">antimony<span>.</span></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ===================== TAB III · THE ENGAGEMENT ===================== -->
+<div class="panel" id="panel-2">
+
+  <header class="hero">
+    <div class="wrap">
+      <div class="eyebrow rv">The Engagement · How the platform gets built</div>
+      <h1 class="rv">A twelve-month partnership to build the <em>platform brand.</em></h1>
+      <p class="sub rv">Codify the founder brand, define the platform positioning, build the content and recruitment engine, and lay the infrastructure to take Wallace from a strong regional player to the most attractive independent platform in the country.</p>
+      <div class="meta rv">
+        <div><div class="k">Term</div><div class="v">12 months</div></div>
+        <div><div class="k">Model</div><div class="v">Strategic retainer</div></div>
+        <div><div class="k">Start</div><div class="v">On your timeline</div></div>
+        <div><div class="k">Investment</div><div class="v">$6,467 / mo</div></div>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <div class="wrap">
+      <span class="sec-num rv">01 · The partnership</span>
+      <h2 class="rv">One partnership, five workstreams, built to compound.</h2>
+      <p class="body rv">This isn't a campaign with an end date. It's a twelve-month build that turns the platform Luke has into the brand the market chooses. Five workstreams run in parallel, each accountable to the same outcome: making Wallace the obvious place for the right agents and operators to build. The investment is a flat monthly retainer, allocated transparently across the five so it's always clear where the value is coming from.</p>
+      <div class="ws rv">
+        <div class="ws-row"><div class="wn">Founder Brand Strategy &amp; Narrative</div><p>Ongoing founder brand development, personal narrative, thought leadership content, speaking and media positioning.</p></div>
+        <div class="ws-row"><div class="wn">Content &amp; Creative Production</div><p>Monthly content: long-form articles, social posts, editorial assets, recruitment creative and photography direction.</p></div>
+        <div class="ws-row"><div class="wn">Employer Brand &amp; Recruitment System</div><p>Recruitment campaign management, agent value proposition, careers narrative and recruitment asset evolution.</p></div>
+        <div class="ws-row"><div class="wn">Acquisition &amp; Partnership Positioning</div><p>Acquisition outreach narratives, pitch materials, partnership positioning and bespoke outreach support.</p></div>
+        <div class="ws-row"><div class="wn">Reporting, Strategy &amp; Advisory</div><p>Monthly performance reporting, quarterly strategic review and ongoing advisory access to Sam.</p></div>
+      </div>
+      <div class="invest-total rv"><span>$6,467</span> / month · AUD incl GST · $77,604 over twelve months</div>
+      <p class="rv" style="font-size:14px;color:var(--body);line-height:1.6;margin-top:20px;max-width:72ch"><strong>How we start.</strong> The build begins on signing, with the first invoice deferred to mid-July. The work is already in motion, and value already landing, before anything is due.</p>
+    </div>
+  </section>
+
+  <section style="background:var(--cream-2)">
+    <div class="wrap">
+      <span class="sec-num rv">02 · How it runs</span>
+      <h2 class="rv">A structured build, in five phases.</h2>
+      <div class="phases rv">
+        <div class="phase"><div class="pp">01</div><h3>Discover</h3><p>Founder and team interviews, market and competitor read, the platform's real advantages mapped, and an honest audit of how Wallace currently shows up.</p></div>
+        <div class="phase"><div class="pp">02</div><h3>Define</h3><p>Founder brand, platform positioning, the messaging that ladders back to the system, and the content and recruitment territory Wallace will own.</p></div>
+        <div class="phase"><div class="pp">03</div><h3>Build</h3><p>The founder content engine, recruitment and acquisition assets, the brand and digital credibility layer, and campaign creative.</p></div>
+        <div class="phase"><div class="pp">04</div><h3>Activate</h3><p>Content live, founder profile in market, recruitment campaigns deployed, acquisition conversations opened, speaking and media underway.</p></div>
+        <div class="phase"><div class="pp">05</div><h3>Optimise</h3><p>Monthly reporting, quarterly strategic reviews, and continual refinement as the platform scales across markets.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <span class="sec-num rv">03 · What we're aiming at</span>
+      <h2 class="rv">Twelve-month target outcomes.</h2>
+      <div class="outcomes five rv">
+        <div class="oc"><div class="of">50<span class="u">+</span></div><p>Qualified agent enquiries over twelve months, from founder content, employer brand and platform credibility.</p></div>
+        <div class="oc"><div class="of">20<span class="u">+</span></div><p>Acquisition conversations with owner-operators or sub-scale agencies weighing succession or partnership.</p></div>
+        <div class="oc"><div class="of">10</div><p>Office expansion enablement across Auckland, Wellington, Christchurch and Queenstown within twelve months.</p></div>
+        <div class="oc"><div class="of">12<span class="u">+</span></div><p>Speaking, podcast and earned-media appearances, establishing Luke as a leading voice on operator-led growth.</p></div>
+        <div class="oc"><div class="of">90<span class="u">%</span></div><p>Agent retention a year, against the roughly 25% churn the industry treats as normal. The agency agents don't leave.</p></div>
+      </div>
+      <p class="statnote rv">Targets are directional and set jointly at kickoff. The industry churn benchmark is indicative.</p>
+    </div>
+  </section>
+
+  <section style="background:var(--cream-2)">
+    <div class="wrap">
+      <span class="sec-num rv">04 · The next step</span>
+      <div class="cols tight">
+        <div class="rv"><h2>The platform's built. Let's make the market see it.</h2></div>
+        <div class="rv"><p class="body" style="margin-top:0">Everything Wallace needs to win the next decade already exists inside the business. The work is making it legible. The partnership is mapped and ready, and it moves on your timeline rather than the market's. When the timing's right, we begin.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="closing">
+    <div class="wrap">
+      <div class="big rv">Wallace already runs like a platform. The next twelve months are about making it <span class="accent">impossible to ignore.</span></div>
+      <div class="sign rv">
+        <div class="sm">Engagement overview prepared for Luke Nutting, Wallace Real Estate. Developed with Antimony Studio, June 2026.</div>
+        <div class="wm">antimony<span>.</span></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="c">© Antimony Studio 2026 · Confidential · Prepared for Luke Nutting, Wallace Real Estate</div>
+    <div class="tag">A studio for atomic brand evolution.</div>
+  </div>
+</footer>
+
+<script>
+  const panels=[...document.querySelectorAll('.panel')];
+  const tabs=[...document.querySelectorAll('.tab')];
+  function reveal(panel){
+    const items=panel.querySelectorAll('.rv');
+    const io=new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+    },{threshold:.12,rootMargin:'0px 0px -8% 0px'});
+    items.forEach((el)=>{
+      el.classList.remove('in');
+      el.style.transitionDelay=(Math.min([...items].indexOf(el),6)*60)+'ms';
+      io.observe(el);
+    });
+    requestAnimationFrame(()=>{
+      items.forEach(el=>{ const r=el.getBoundingClientRect(); if(r.top<window.innerHeight*0.92){ el.classList.add('in'); } });
+    });
+  }
+  function go(i){
+    panels.forEach((p,idx)=>p.classList.toggle('show',idx===i));
+    tabs.forEach((t,idx)=>t.classList.toggle('active',idx===i));
+    window.scrollTo({top:0,behavior:'auto'});
+    reveal(panels[i]);
+  }
+  const prog=document.getElementById('progress');
+  window.addEventListener('scroll',()=>{
+    const h=document.documentElement;
+    const sc=(h.scrollTop)/(h.scrollHeight-h.clientHeight)||0;
+    prog.style.width=(sc*100)+'%';
+  },{passive:true});
+  reveal(panels[0]);
+</script>
+</body>
+</html>
